@@ -1,5 +1,7 @@
 # vscp-din-wireless-esp32-odessa
 
+[![Build](https://github.com/grodansparadis/vscp-din-wireless-esp32-odessa/actions/workflows/build.yml/badge.svg)](https://github.com/grodansparadis/vscp-din-wireless-esp32-odessa/actions/workflows/build.yml)
+
 Version 2 of the Odessa module: the [CAN4VSCP Odessa](https://github.com/grodansparadis/can4vscp-odessa) on an ESP32-S3, with CAN **or** Wi-Fi.
 
 Odessa has eighteen digital outputs, numbered 3-20 after the pins of its expansion connector (pin 13 and 14 have no output), for relays, LEDs or other actuators. The outputs are set with three control registers, which are saved and restored at start, and by other nodes' events through the decision matrix (SET, CLR, SETALL, CLRALL), which sends On/Off events. Each pin has its own subzone. It has the same registers, events and decision matrix as the CAN4VSCP Odessa.
